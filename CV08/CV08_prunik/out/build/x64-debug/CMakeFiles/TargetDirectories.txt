@@ -1,0 +1,3 @@
+D:/281933/PC1T/CV08/CV08_prunik/out/build/x64-debug/CMakeFiles/CV08_prunik.dir
+D:/281933/PC1T/CV08/CV08_prunik/out/build/x64-debug/CMakeFiles/edit_cache.dir
+D:/281933/PC1T/CV08/CV08_prunik/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
