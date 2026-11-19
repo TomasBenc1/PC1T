@@ -1,0 +1,4 @@
+Pocet pismen je:90
+Pocet cisel je:7
+Pocet slov je:21
+Pocet vet je:3
